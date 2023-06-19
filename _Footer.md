@@ -121,7 +121,7 @@ email = PreferencesManager.getDefaultSharedPreferences(binding.root.context).get
 ### [Faqs](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/fragments/FaqsFragment.kt)
 
 
-![Faqs Fragment](https://github.com/leoneliker/MeetMap/tree/master/img/Faqs.png)
+![Faqs Fragment](https://github.com/leoneliker/MeetMap/blob/master/img/Faqs.png)
 
 
 ### [ContactUs](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/fragments/ConctactUsFragment.kt)
