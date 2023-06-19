@@ -4,24 +4,24 @@
 #### Welcome to MeetMap, an application that will allow you to meet a lot of people doing really interesting plans in Madrid.
 
 ##### The app is simple, the first time that you open it, u will have to choose between login or sing up, since the app has a carousel with the posibilities of the same
-![Initial](img/initial.png)
+![Initial](https://github.com/leoneliker/MeetMap/tree/master/img/initial.png)
 
 
 ##### The following times that you start the app, you will be automaticaly directed to the map, the principal function of MeetMap
-![Map](img/map.png)
+![Map](https://github.com/leoneliker/MeetMap/tree/master/img/map.png)
 
 In this map, u will see the nearest activities in the zone (actually just in Madrid). You can select any and sing up to do them.
 Additionaly, the user will be able to search something in a bar, or filter the activities.
 Once the user select one of the activities, he will see something like that:
 
 
-![Activity](img/activity.png)
+![Activity](https://github.com/leoneliker/MeetMap/tree/master/img/activity.png)
 
 
 As you can see, the activity will show some info, a button for save it and another button which show the people who is already sing up. If you click that button, you will see a list with that people, something like that:
 
 
-![List](img/List.png)
+![List](https://github.com/leoneliker/MeetMap/tree/master/img/List.png)
 
 The user can click in any of this people to chat with them, of course, any user can block his appearence in this list.
 
@@ -30,14 +30,14 @@ Finally, back in the map, we can see:
 ##### The like button, where you can see the plans that you has selected
 ##### The chat button, where you can see the chats with other people
 ##### A slide menu, where the user has a lot of posibilities, like that:
-![Slide](img/slide.png)
+![Slide](https://github.com/leoneliker/MeetMap/tree/master/img/slide.png)
 
 Also, you can see an example of edit your profile.
 
 ## [Figma prototype](https://www.figma.com/file/BnFUxtnABdXq7QyjVwtNXr/MeetMap?node-id=58%3A35&t=M3GuCny9oMMSULwz-1)
 
 
-![Figma prototype](img/figma_prototype.png)
+![Figma prototype](https://github.com/leoneliker/MeetMap/tree/master/img/figma_prototype.png)
 
 
 ## App Development
@@ -49,7 +49,7 @@ Also, you can see an example of edit your profile.
 [Splash](https://www.youtube.com/shorts/q-YjV9VqvEQ) view with two animations of two hands coming together.
 
 
-![Splash Gif](img/splash_gif.gif)
+![Splash Gif](https://github.com/leoneliker/MeetMap/tree/master/img/splash_gif.gif)
 
 
 ## [Initial View](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/Initial.kt)
@@ -58,7 +58,7 @@ Also, you can see an example of edit your profile.
 [Initial carousel](https://www.youtube.com/shorts/cyRHQYf8o8I) that starts the app with information about the possibilities of the application.
 
 
-![Initial Gif](img/initial_gif.gif)
+![Initial Gif](https://github.com/leoneliker/MeetMap/tree/master/img/initial_gif.gif)
 
 
 ## Login and Sign Up
@@ -67,7 +67,7 @@ Also, you can see an example of edit your profile.
 Login and SignUp connected to the database and with verification of the fields. Option to sign up and log in with Google account
 
 
-[![Login](img/Login.png)](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/LoginScroll.kt)  [![SignUp](img/signUp.png)](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/SignUpScroll.kt)
+[![Login](https://github.com/leoneliker/MeetMap/tree/master/img/Login.png)](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/LoginScroll.kt)  [![SignUp](https://github.com/leoneliker/MeetMap/tree/master/img/signUp.png)](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/SignUpScroll.kt)
 
 
 ## [Fragments Main View](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/MainAppActivity.kt)
@@ -76,18 +76,18 @@ Login and SignUp connected to the database and with verification of the fields. 
 [Main view of the application](https://www.youtube.com/shorts/GnJL-nRWt7w).  A map that through the location allows you to know the plans that are nearby. A bar with buttons that allows navigation between the different possibilities of the app: favorites, chat, profile.
 
 
-![Fragments Gif](img/fragments_gif.gif)
+![Fragments Gif](https://github.com/leoneliker/MeetMap/tree/master/img/fragments_gif.gif)
 
 
 Connects with device location for geolocation:
 
 
-[![Map](img/ubicacion.png)](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/fragments/MapFragment.kt)
+[![Map](https://github.com/leoneliker/MeetMap/tree/master/img/ubicacion.png)](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/fragments/MapFragment.kt)
 
 Each marker has information that can be consulted:
 
 
-[![Map](img/mapApp.png)](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/fragments/MapFragment.kt)   [![Map Activity](img/mapActivity.png)](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/fragments/InfoActivityFragment.kt)
+[![Map](https://github.com/leoneliker/MeetMap/tree/master/img/mapApp.png)](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/fragments/MapFragment.kt)   [![Map Activity](https://github.com/leoneliker/MeetMap/tree/master/img/mapActivity.png)](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/fragments/InfoActivityFragment.kt)
 
 
 The user's profile is a [scrollable view](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/fragments/EditProfileFragment.kt) it has a rounded photo of the person, fields with their personal data and two buttons: cancel and save.
@@ -96,13 +96,13 @@ The user's profile is a [scrollable view](https://github.com/leoneliker/MeetMap/
 ### [Edit profile](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/fragments/EditProfileFragment.kt)
 
 
-![Edit Profile](img/editProfile.png)
+![Edit Profile](https://github.com/leoneliker/MeetMap/tree/master/img/editProfile.png)
 
 
 The information and the photo can be edited and the changes are observed in that same view and in the drop-down side menu
 
 
-[![Navigation View first photo ](img/navViewEspFoto1.png)](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/res/layout/activity_main_app.xml)    [![Navigation View photo changed](img/navViewEsp.png)](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/MainAppActivity.kt)
+[![Navigation View first photo ](https://github.com/leoneliker/MeetMap/tree/master/img/navViewEspFoto1.png)](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/res/layout/activity_main_app.xml)    [![Navigation View photo changed](https://github.com/leoneliker/MeetMap/tree/master/img/navViewEsp.png)](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/MainAppActivity.kt)
 
 ``` kotlin
 email = PreferencesManager.getDefaultSharedPreferences(binding.root.context).getEmail()
@@ -121,13 +121,13 @@ email = PreferencesManager.getDefaultSharedPreferences(binding.root.context).get
 ### [Faqs](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/fragments/FaqsFragment.kt)
 
 
-![Faqs Fragment](img/Faqs.png)
+![Faqs Fragment](https://github.com/leoneliker/MeetMap/tree/master/img/Faqs.png)
 
 
 ### [ContactUs](https://github.com/leoneliker/MeetMap/blob/master/app/src/main/java/com/ikalne/meetmap/fragments/ConctactUsFragment.kt)
 
 
-![ContactUsFragment](img/contactEng.png)
+![ContactUsFragment](https://github.com/leoneliker/MeetMap/tree/master/img/contactEng.png)
 
 
 ## Languages
@@ -136,13 +136,13 @@ email = PreferencesManager.getDefaultSharedPreferences(binding.root.context).get
 The app is available in English and Spanish:
 
 
-![Sign up in English](img/signUp.png)   ![Registro in Spanish](img/registroEsp.png)
+![Sign up in English](https://github.com/leoneliker/MeetMap/tree/master/img/signUp.png)   ![Registro in Spanish](https://github.com/leoneliker/MeetMap/tree/master/img/registroEsp.png)
 
 
-![Navigation View in English](img/navViewEng.png)   ![Navigation View in Spanish](img/navViewEsp.png)
+![Navigation View in English](https://github.com/leoneliker/MeetMap/tree/master/img/navViewEng.png)   ![Navigation View in Spanish](https://github.com/leoneliker/MeetMap/tree/master/img/navViewEsp.png)
 
 
-![Contact us in English](img/contactEng.png)   ![Contactanos in Spanish](img/contactoEsp.png)
+![Contact us in English](https://github.com/leoneliker/MeetMap/tree/master/img/contactEng.png)   ![Contactanos in Spanish](https://github.com/leoneliker/MeetMap/tree/master/img/contactoEsp.png)
 
 
 
